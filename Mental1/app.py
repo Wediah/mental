@@ -8,8 +8,8 @@ import numpy as np
 # Load model and scaler
 @st.cache_resource
 def load_model():
-    model = joblib.load('saved_models/stacking_classifier.pkl')
-    scaler = joblib.load('saved_models/scaler.pkl')
+    model = joblib.load('Mental1/saved_models/stacking_classifier.pkl')
+    scaler = joblib.load('Mental1/saved_models/scaler.pkl')
     return model, scaler
 
 model, scaler = load_model()
